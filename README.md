@@ -1,4 +1,4 @@
-# Credit Approval System (Backend Assignment)
+# Credit Approval System
 
 This project implements a backend credit approval system using **Django**, **Django REST Framework**, **PostgreSQL**, **Docker**, **Celery**, and **Redis**.
 
