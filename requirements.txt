@@ -1,0 +1,9 @@
+Django>=4.2
+djangorestframework
+psycopg2-binary
+python-dotenv
+pandas
+openpyxl
+celery
+redis
+python-dateutil
