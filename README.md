@@ -1,14 +1,3 @@
-🔥 **Awesome — final polish time.**
-I’ll do **two things** clearly and cleanly:
-
-1️⃣ Give you a **submission-ready `README.md`**
-2️⃣ Answer **exactly** how and when ingestion runs (no confusion)
-
----
-
-# 📘 README.md (COPY–PASTE THIS)
-
-````md
 # Credit Approval System (Backend Assignment)
 
 This project implements a backend credit approval system using **Django**, **Django REST Framework**, **PostgreSQL**, **Docker**, **Celery**, and **Redis**.
